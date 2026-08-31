@@ -1,0 +1,34 @@
+/*Name:Sagar Pandey
+ PRN:26070122173
+  Batch:C1
+  Experiment No.2*/
+
+
+#include<stdio.h>
+int main(){
+    int a,b;
+    a = printf("enter first number:");
+    scanf("%d",&a);
+    b = printf("enter second number:");
+    scanf("%d",&b);
+
+    if( a > b){
+        printf("%d is greater",a);
+    }
+    else if(b>a){
+        printf("%d is greater",b);
+    }
+
+    else if (a == b){
+        printf("%d is equal to %d",a,b);
+    }
+}
+
+OUTPUT:
+enter first number:7
+enter second number:8
+8 is greater
+
+enter first number:6
+enter second number:6
+6 is equal to 6
